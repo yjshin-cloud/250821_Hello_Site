@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Link Search</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="header-content">
+          <h1>공부할 때 참고할 링크</h1>
+          <button class="theme-toggle" id="themeToggle" aria-label="테마 변경">
+            <span id="themeIcon">☀️</span>
+          </button>
+        </div>
+      </header>
+      <main>
+        <section class="category">
+          <h2>디자인 사전 & 레퍼런스</h2>
+          <ul>
+            <li>
+              <a href="https://designbase.co.kr/dictionary/" target="_blank"
+                >디자인 용어 사전</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>디자인 용어 사전</h3>
+                  <span class="preview-url">designbase.co.kr</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://designbase.co.kr/favicon.ico"
+                    alt="designbase preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-book"></i>
+                    <p>디자인 관련 용어들을 쉽게 찾아볼 수 있는 사전</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="https://upa.userspoon.com/" target="_blank"
+                >UX 레퍼런스 (Userspoon)</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>UX 레퍼런스</h3>
+                  <span class="preview-url">upa.userspoon.com</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://upa.userspoon.com/favicon.ico"
+                    alt="userspoon preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-users"></i>
+                    <p>다양한 UX 디자인 사례와 레퍼런스 모음</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="https://uibowl.io/website" target="_blank"
+                >UI 레퍼런스 (UI BOWL)</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>UI BOWL</h3>
+                  <span class="preview-url">uibowl.io</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://uibowl.io/favicon.ico"
+                    alt="uibowl preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-palette"></i>
+                    <p>웹사이트 UI 디자인 영감과 레퍼런스</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="https://wwit.design/" target="_blank"
+                >모바일 UI 레퍼런스 (WWIT)</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>WWIT Design</h3>
+                  <span class="preview-url">wwit.design</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://wwit.design/favicon.ico"
+                    alt="wwit preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-mobile-alt"></i>
+                    <p>모바일 앱 UI 디자인 패턴과 트렌드</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="category">
+          <h2>웹사이트 수상작</h2>
+          <ul>
+            <li>
+              <a href="https://www.gdweb.co.kr/main/" target="_blank"
+                >국내 웹사이트 수상작 (GDWEB)</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>GDWEB</h3>
+                  <span class="preview-url">gdweb.co.kr</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://www.gdweb.co.kr/favicon.ico"
+                    alt="gdweb preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-trophy"></i>
+                    <p>국내 우수 웹사이트 수상작 모음</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a
+                href="https://ifdesign.com/en/winner-ranking/winner-overview?awardId=2&categoryId=282&sort=desc&yearId=4"
+                target="_blank"
+                >글로벌 웹사이트 수상작 (iF Design)</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>iF Design Award</h3>
+                  <span class="preview-url">ifdesign.com</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://ifdesign.com/favicon.ico"
+                    alt="iF Design preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-award"></i>
+                    <p>세계적인 디자인 어워드 수상작들</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="category">
+          <h2>폰트 & 색상</h2>
+          <ul>
+            <li>
+              <a href="https://fonts.google.com/?script=Kore" target="_blank"
+                >Google Fonts (한국어)</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>Google Fonts</h3>
+                  <span class="preview-url">fonts.google.com</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://fonts.google.com/favicon.ico"
+                    alt="Google Fonts preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-font"></i>
+                    <p>구글에서 제공하는 무료 웹폰트 모음</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="https://noonnu.cc/" target="_blank"
+                >눈누 (상업용 무료 한글 폰트)</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>눈누</h3>
+                  <span class="preview-url">noonnu.cc</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://noonnu.cc/favicon.ico"
+                    alt="noonnu preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-language"></i>
+                    <p>상업적 이용 가능한 한글 폰트 모음</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="https://colorhunt.co/" target="_blank">Color Hunt</a>
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>Color Hunt</h3>
+                  <span class="preview-url">colorhunt.co</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://colorhunt.co/favicon.ico"
+                    alt="Color Hunt preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-palette"></i>
+                    <p>아름다운 컬러 팔레트 컬렉션</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="category">
+          <h2>개발 & 학습</h2>
+          <ul>
+            <li>
+              <a href="https://codepen.io/trending" target="_blank"
+                >CodePen (Trending)</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>CodePen</h3>
+                  <span class="preview-url">codepen.io</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://codepen.io/favicon.ico"
+                    alt="CodePen preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-code"></i>
+                    <p>프론트엔드 코드 실험과 공유 플랫폼</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a
+                href="https://developer.mozilla.org/ko/docs/Web/CSS"
+                target="_blank"
+                >MDN - CSS</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>MDN Web Docs</h3>
+                  <span class="preview-url">developer.mozilla.org</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://developer.mozilla.org/favicon.ico"
+                    alt="MDN preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-book-open"></i>
+                    <p>웹 개발 기술 공식 문서와 가이드</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a
+                href="https://getbootstrap.com/docs/5.3/getting-started/introduction/"
+                target="_blank"
+                >Bootstrap Docs</a
+              >
+              <div class="preview">
+                <div class="preview-header">
+                  <h3>Bootstrap</h3>
+                  <span class="preview-url">getbootstrap.com</span>
+                </div>
+                <div class="preview-image">
+                  <img
+                    src="https://getbootstrap.com/favicon.ico"
+                    alt="Bootstrap preview"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="preview-fallback">
+                    <i class="fas fa-layer-group"></i>
+                    <p>반응형 웹 개발을 위한 CSS 프레임워크</p>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+      <footer>
+        <p>Generated by yjshin</p>
+      </footer>
+    </div>
+    <script>
+      // 테마 토글 기능
+      const themeToggle = document.getElementById('themeToggle');
+      const themeIcon = document.getElementById('themeIcon');
+      const body = document.body;
+
+      // 저장된 테마 불러오기 또는 기본값 설정
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      body.setAttribute('data-theme', savedTheme);
+      updateThemeIcon(savedTheme);
+
+      // 테마 토글 이벤트
+      themeToggle.addEventListener('click', () => {
+        const currentTheme = body.getAttribute('data-theme');
+        const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+        
+        body.setAttribute('data-theme', newTheme);
+        localStorage.setItem('theme', newTheme);
+        updateThemeIcon(newTheme);
+      });
+
+      // 아이콘 업데이트 함수
+      function updateThemeIcon(theme) {
+        if (theme === 'dark') {
+          themeIcon.textContent = '🌙';
+        } else {
+          themeIcon.textContent = '☀️';
+        }
+      }
+    </script>
+  </body>
+</html>
